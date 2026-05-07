@@ -1,0 +1,8 @@
+Sales Summary
+----------------------------
+Total Sales: R$ 56.521,55
+
+Details:
+January.txt: R$ 15.420,50
+February.txt: R$ 18.990,75
+March.txt: R$ 22.110,30
